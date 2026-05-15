@@ -1,0 +1,139 @@
+import os
+import subprocess
+import ipaddress
+import tkinter as tk
+from tkinter import messagebox, ttk, simpledialog
+
+class NetworkSecurityApp:
+    def __init__(self, root):
+        self.root = root
+        self.root.title("Sécurité Réseau")
+        self.root.geometry("800x500")
+        
+        self.devices = []
+        
+        # Configuration du style pour les widgets
+        self.style = ttk.Style()
+        self.style.configure("TButton", font=("Arial", 12))
+        self.style.configure("Treeview.Heading", font=("Arial", 12, "bold"))
+        
+        # Menu
+        self.menu_bar = tk.Menu(self.root)
+        self.root.config(menu=self.menu_bar)
+        
+        self.file_menu = tk.Menu(self.menu_bar, tearoff=0)
+        self.file_menu.add_command(label="Quitter", command=self.root.quit)
+        self.menu_bar.add_cascade(label="Fichier", menu=self.file_menu)
+        
+        self.help_menu = tk.Menu(self.menu_bar, tearoff=0)
+        self.help_menu.add_command(label="À propos", command=self.show_about)
+        self.menu_bar.add_cascade(label="Aide", menu=self.help_menu)
+        
+        # Cadre principal
+        self.main_frame = tk.Frame(self.root)
+        self.main_frame.pack(fill=tk.BOTH, expand=True, padx=10, pady=10)
+        
+        # Boutons
+        button_frame = tk.Frame(self.main_frame)
+        button_frame.pack(fill=tk.X, pady=10)
+        
+        ttk.Button(button_frame, text="Scanner Réseau", command=self.scan_network).pack(side=tk.LEFT, padx=5)
+        ttk.Button(button_frame, text="Ajouter un Appareil", command=self.add_device).pack(side=tk.LEFT, padx=5)
+        ttk.Button(button_frame, text="Supprimer un Appareil", command=self.remove_device).pack(side=tk.LEFT, padx=5)
+        ttk.Button(button_frame, text="Bloquer un Service", command=self.block_service).pack(side=tk.LEFT, padx=5)
+        ttk.Button(button_frame, text="Lister Services et Applications", command=self.list_services).pack(side=tk.LEFT, padx=5)
+        
+        # Tableau des appareils
+        self.devices_table = ttk.Treeview(self.main_frame, columns=("Nom", "IP"), show='headings', height=15)
+        self.devices_table.heading("Nom", text="Nom")
+        self.devices_table.heading("IP", text="IP")
+        self.devices_table.column("Nom", width=200)
+        self.devices_table.column("IP", width=200)
+        self.devices_table.pack(fill=tk.BOTH, expand=True)
+    
+    def scan_network(self):
+        # Scanne un réseau local sans utiliser nmap
+        self.devices = []
+        network = simpledialog.askstring("Scanner Réseau", "Entrez l'adresse du réseau (ex: 192.168.1.0/24):")
+        
+        if network:
+            try:
+                net = ipaddress.ip_network(network, strict=False)
+                for ip in net.hosts():
+                    ip_str = str(ip)
+                    if self.ping_device(ip_str):
+                        self.devices.append(("Appareil", ip_str))
+                self.update_table()
+            except ValueError:
+                messagebox.showwarning("Erreur", "Adresse réseau invalide.")
+    
+    def ping_device(self, ip):
+        # Envoie un ping à une adresse IP et retourne True si l'appareil répond
+        response = os.system(f"ping -n 1 -w 1 {ip}")  # sous Windows
+        return response == 0
+    
+    def add_device(self):
+        name = simpledialog.askstring("Ajouter Appareil", "Entrez le nom de l'appareil :")
+        ip = simpledialog.askstring("Ajouter Appareil", "Entrez l'adresse IP de l'appareil :")
+        if name and ip:
+            self.devices.append((name, ip))
+            self.update_table()
+        else:
+            messagebox.showwarning("Erreur", "Nom ou IP invalide.")
+    
+    def remove_device(self):
+        selected_item = self.devices_table.selection()
+        if not selected_item:
+            messagebox.showwarning("Erreur", "Veuillez sélectionner un appareil à supprimer.")
+            return
+        
+        confirm = messagebox.askyesno("Confirmation", "Êtes-vous sûr de vouloir supprimer cet appareil ?")
+        if confirm:
+            for item in selected_item:
+                values = self.devices_table.item(item, "values")
+                self.devices.remove(values)
+                self.devices_table.delete(item)
+    
+    def block_service(self):
+        messagebox.showinfo("Bloquer Service", "Fonctionnalité à implémenter.")
+    
+    def list_services(self):
+        services_window = tk.Toplevel(self.root)
+        services_window.title("Services et Applications")
+        services_window.geometry("800x400")
+        
+        services_table = ttk.Treeview(services_window, columns=("Nom", "PID", "Mémoire"), show='headings', height=20)
+        services_table.heading("Nom", text="Nom")
+        services_table.heading("PID", text="PID")
+        services_table.heading("Mémoire", text="Mémoire (Ko)")
+        services_table.column("Nom", width=400)
+        services_table.column("PID", width=100)
+        services_table.column("Mémoire", width=150)
+        services_table.pack(fill=tk.BOTH, expand=True)
+        
+        try:
+            result = subprocess.run(["tasklist"], capture_output=True, text=True, check=True)
+            lines = result.stdout.splitlines()
+            for line in lines[3:]:
+                parts = line.split()
+                if len(parts) >= 5:
+                    name = parts[0]
+                    pid = parts[1]
+                    memory = parts[-2]
+                    services_table.insert("", "end", values=(name, pid, memory))
+        except Exception as e:
+            messagebox.showerror("Erreur", f"Impossible de récupérer les services : {e}")
+    
+    def update_table(self):
+        for row in self.devices_table.get_children():
+            self.devices_table.delete(row)
+        for device in self.devices:
+            self.devices_table.insert("", "end", values=device)
+    
+    def show_about(self):
+        messagebox.showinfo("À propos", "Application de Sécurité Réseau\nVersion 1.0")
+
+if __name__ == "__main__":
+    root = tk.Tk()
+    app = NetworkSecurityApp(root)
+    root.mainloop()

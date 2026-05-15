@@ -1,0 +1,12 @@
+[INFO   ] Logger: Record log in /storage/emulated/0/qpython/.kivy/logs/kivy_25-03-08_0.txt
+[WARNING] [Config      ] Upgrading configuration in progress.
+[WARNING] [Config      ] Older configuration version detected (0 instead of 21)
+[INFO   ] Kivy: v2.0.0
+[INFO   ] Kivy: Installed at "/storage/emulated/0/qpython/cache/pip-build-x1hwqe0o/kivy/kivy/__init__.py"
+[INFO   ] Python: v3.6.6 (qpyc:3.6.6, Jul 26 2018, 03:54:22) [BUILD WITH QPY3-TOOLCHAIN (https://github.com/qpython-android) ]
+[INFO   ] Python: Interpreter at "/data/user/0/org.qpython.qpy3/files/bin/python3-android5"
+[WARNING] stderr: Traceback (most recent call last):
+[WARNING] stderr:   File "<string>", line 1, in <module>
+[WARNING] stderr:   File "/storage/emulated/0/qpython/cache/pip-build-x1hwqe0o/kivy/setup.py", line 370, in <module>
+[WARNING] stderr:     import Cython
+[WARNING] stderr: ModuleNotFoundError: No module named 'Cython'

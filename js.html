@@ -1,0 +1,47 @@
+
+    <!<!DOCTYPE HTML>
+    <HTML>
+    <head>
+        <script >
+
+
+
+class Joueur {
+  constructor(nom) {
+    this.nom = nom;
+    this.niveau = 1;
+    this.hp = 100;
+    this.mp = 50;
+    this.stats = { Force: 10, Agilité: 8, Endurance: 9, Intelligence: 7, Chance: 5 };
+    this.xp = 0;
+  }
+
+  afficherStats() {
+    console.log(`Nom : ${this.nom}, Niveau : ${this.niveau}`);
+    console.log(`HP : ${this.hp}, MP : ${this.mp}`);
+    console.log("Statistiques :");
+    for (let [stat, valeur] of Object.entries(this.stats)) {
+      console.log(`- ${stat} : ${valeur}`);
+    }
+  }
+
+  gagnerXP(points) {
+    this.xp += points;
+    if (this.xp >= 100) {
+      this.niveau++;
+      this.xp -= 100;
+      console.log(`${this.nom} est monté au niveau ${this.niveau} !`);
+    }
+  }
+}
+
+// Exemple d'utilisation
+let joueur = new Joueur("Shadow Reaper");
+joueur.afficherStats();
+joueur.gagnerXP(120);
+</script>
+</head>
+<bdo dir="">
+    
+</bdo>
+</HTML>

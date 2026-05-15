@@ -1,0 +1,6 @@
+Installation termine...
+COMPUTERSCANSECURITY  est une application permettant d'afficher instantanement les noms toutes les sur
+programmes antivirus et firewail du systeme d'exploitation WINDOWS. 
+Il peut fonctionner sur n'importe quelle version de WINDOWS et son utilisation n'est pas 
+complique . 
+NB : Le lancer en mode administrateur.

@@ -1,0 +1,459 @@
+=== RAPPORT DE SECURITE DU SYSTEME ===
+
+[SYSTEME]
+Système d'exploitation : Windows 10
+Architecture : 64bit
+Nom de la machine : DESKTOP-5OBME5J
+Processeur : AMD64 Family 16 Model 6 Stepping 2, AuthenticAMD
+
+[ANTIVIRUS]
+displayName              : Windows Defender
+instanceGuid             : {D68DDC3A-831F-4fae-9E44-DA132C1ACF46}
+pathToSignedProductExe   : windowsdefender://
+pathToSignedReportingExe : %ProgramFiles%\Windows Defender\MsMpeng.exe
+productState             : 397568
+timestamp                : Wed, 23 Apr 2025 13:25:07 GMT
+PSComputerName           :
+
+[PARE-FEU]
+Name                            : Domain
+Enabled                         : True
+DefaultInboundAction            : NotConfigured
+DefaultOutboundAction           : NotConfigured
+AllowInboundRules               : NotConfigured
+AllowLocalFirewallRules         : NotConfigured
+AllowLocalIPsecRules            : NotConfigured
+AllowUserApps                   : NotConfigured
+AllowUserPorts                  : NotConfigured
+AllowUnicastResponseToMulticast : NotConfigured
+NotifyOnListen                  : True
+EnableStealthModeForIPsec       : NotConfigured
+LogFileName                     : %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+LogMaxSizeKilobytes             : 4096
+LogAllowed                      : False
+LogBlocked                      : False
+LogIgnored                      : NotConfigured
+DisabledInterfaceAliases        : {NotConfigured}
+
+Name                            : Private
+Enabled                         : True
+DefaultInboundAction            : NotConfigured
+DefaultOutboundAction           : NotConfigured
+AllowInboundRules               : NotConfigured
+AllowLocalFirewallRules         : NotConfigured
+AllowLocalIPsecRules            : NotConfigured
+AllowUserApps                   : NotConfigured
+AllowUserPorts                  : NotConfigured
+AllowUnicastResponseToMulticast : NotConfigured
+NotifyOnListen                  : True
+EnableStealthModeForIPsec       : NotConfigured
+LogFileName                     : %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+LogMaxSizeKilobytes             : 4096
+LogAllowed                      : False
+LogBlocked                      : False
+LogIgnored                      : NotConfigured
+DisabledInterfaceAliases        : {NotConfigured}
+
+Name                            : Public
+Enabled                         : True
+DefaultInboundAction            : NotConfigured
+DefaultOutboundAction           : NotConfigured
+AllowInboundRules               : NotConfigured
+AllowLocalFirewallRules         : NotConfigured
+AllowLocalIPsecRules            : NotConfigured
+AllowUserApps                   : NotConfigured
+AllowUserPorts                  : NotConfigured
+AllowUnicastResponseToMulticast : NotConfigured
+NotifyOnListen                  : True
+EnableStealthModeForIPsec       : NotConfigured
+LogFileName                     : %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+LogMaxSizeKilobytes             : 4096
+LogAllowed                      : False
+LogBlocked                      : False
+LogIgnored                      : NotConfigured
+DisabledInterfaceAliases        : {NotConfigured}
+
+[SERVICES EN COURS]
+Erreur : Command 'powershell Get-Service | Where-Object {$_.Status -eq 'Running'} | Select-Object -First 10' returned non-zero exit status 255.
+
+[MISES À JOUR]
+Converting C:\WINDOWS\logs\WindowsUpdate into C:\Users\VENJ\Desktop\WindowsUpdate.log ...
+
+
+    R‚pertoireÿ: C:\Users\VENJ\AppData\Local\Temp\WindowsUpdateLog
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+d-----         4/23/2025   3:10 PM                SymCache                                                             
+
+Entr‚e
+----------------
+Fichier(s)ÿ:
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250413.153108.129.1.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250413.154544.087.1.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250413.193436.902.1.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250413.193436.902.2.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250413.193436.902.3.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250413.193436.902.4.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250413.193436.902.5.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250416.102554.491.1.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250416.102554.491.2.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250416.102554.491.3.etl
+
+0.00%5.52%11.03%16.55%22.07%27.59%33.10%38.62%44.14%49.66%55.17%60.69%66.21%71.72%77.24%82.76%88.28%93.79%99.31%100.00%
+
+Sortie
+----------------
+Fichier de vidageÿ:           C:\Users\VENJ\AppData\Local\Temp\WindowsUpdateLog\wuetl.CSV.tmp.00000
+
+L'op‚ration s'est bien d‚roul‚e.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Entr‚e
+----------------
+Fichier(s)ÿ:
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250416.102554.491.4.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250416.102554.491.5.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250416.102554.491.6.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250416.102554.491.7.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250416.102554.491.8.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250416.102554.491.9.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250416.102554.491.10.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250417.184144.757.1.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250417.184144.757.2.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250417.184144.757.3.etl
+
+0.00%5.08%10.16%15.24%20.32%25.40%30.48%35.56%40.63%45.71%50.79%55.87%60.95%66.03%71.11%76.19%81.27%86.35%91.43%96.51%100.00%
+
+Sortie
+----------------
+Fichier de vidageÿ:           C:\Users\VENJ\AppData\Local\Temp\WindowsUpdateLog\wuetl.CSV.tmp.00001
+
+L'op‚ration s'est bien d‚roul‚e.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Entr‚e
+----------------
+Fichier(s)ÿ:
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250417.184144.757.4.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250417.184144.757.5.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250418.102049.185.1.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250418.102049.185.2.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250418.102049.185.3.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250418.102049.185.4.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250418.102049.185.5.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250418.102049.185.6.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250418.102049.185.7.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250419.085732.806.1.etl
+
+0.00%4.98%9.97%14.95%19.94%24.92%29.91%34.89%39.88%44.86%49.84%54.83%59.81%64.80%69.78%74.77%79.75%84.74%89.72%94.70%99.69%100.00%
+
+Sortie
+----------------
+Fichier de vidageÿ:           C:\Users\VENJ\AppData\Local\Temp\WindowsUpdateLog\wuetl.CSV.tmp.00002
+
+L'op‚ration s'est bien d‚roul‚e.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Entr‚e
+----------------
+Fichier(s)ÿ:
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250419.085732.806.2.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250419.085732.806.3.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250419.085732.806.4.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250419.085732.806.5.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250419.085732.806.6.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250419.085732.806.7.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250419.085732.806.8.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250419.085732.806.9.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250419.085732.806.10.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250419.085732.806.11.etl
+
+0.00%4.69%9.38%14.08%18.77%23.46%28.15%32.84%37.54%42.23%46.92%51.61%56.30%61.00%65.69%70.38%75.07%79.77%84.46%89.15%93.84%98.53%100.00%
+
+Sortie
+----------------
+Fichier de vidageÿ:           C:\Users\VENJ\AppData\Local\Temp\WindowsUpdateLog\wuetl.CSV.tmp.00003
+
+L'op‚ration s'est bien d‚roul‚e.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Entr‚e
+----------------
+Fichier(s)ÿ:
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250419.085732.806.12.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250419.085732.806.13.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250419.085732.806.14.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250419.085732.806.15.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250419.085732.806.16.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250419.085732.806.17.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250419.085732.806.18.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250419.085732.806.19.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250419.085732.806.20.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250419.085732.806.21.etl
+
+0.00%4.62%9.25%13.87%18.50%23.12%27.75%32.37%36.99%41.62%46.24%50.87%55.49%60.12%64.74%69.36%73.99%78.61%83.24%87.86%92.49%97.11%100.00%
+
+Sortie
+----------------
+Fichier de vidageÿ:           C:\Users\VENJ\AppData\Local\Temp\WindowsUpdateLog\wuetl.CSV.tmp.00004
+
+L'op‚ration s'est bien d‚roul‚e.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Entr‚e
+----------------
+Fichier(s)ÿ:
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250419.085732.806.22.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250419.085732.806.23.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250419.085732.806.24.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250419.085732.806.25.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250419.085732.806.26.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250419.085732.806.27.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250419.085732.806.28.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250419.085732.806.29.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250419.085732.806.30.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250419.085732.806.31.etl
+
+0.00%4.66%9.33%13.99%18.66%23.32%27.99%32.65%37.32%41.98%46.65%51.31%55.98%60.64%65.31%69.97%74.64%79.30%83.97%88.63%93.29%97.96%100.00%
+
+Sortie
+----------------
+Fichier de vidageÿ:           C:\Users\VENJ\AppData\Local\Temp\WindowsUpdateLog\wuetl.CSV.tmp.00005
+
+L'op‚ration s'est bien d‚roul‚e.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Entr‚e
+----------------
+Fichier(s)ÿ:
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250419.085732.806.32.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250419.085732.806.33.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250419.085732.806.34.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250419.085732.806.35.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250419.085732.806.36.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250419.085732.806.37.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250419.085732.806.38.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250419.085732.806.39.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250420.030716.856.1.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250420.161627.538.1.etl
+
+0.00%5.23%10.46%15.69%20.92%26.14%31.37%36.60%41.83%47.06%52.29%57.52%62.75%67.97%73.20%78.43%83.66%88.89%94.12%99.35%100.00%
+
+Sortie
+----------------
+Fichier de vidageÿ:           C:\Users\VENJ\AppData\Local\Temp\WindowsUpdateLog\wuetl.CSV.tmp.00006
+
+L'op‚ration s'est bien d‚roul‚e.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Entr‚e
+----------------
+Fichier(s)ÿ:
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250420.161627.538.2.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250420.161627.538.3.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250420.161627.538.4.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250420.161627.538.5.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250420.161627.538.6.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250420.161627.538.7.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250422.203827.663.1.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250422.203827.663.2.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250422.203827.663.3.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250422.203827.663.4.etl
+
+0.00%5.08%10.16%15.24%20.32%25.40%30.48%35.56%40.63%45.71%50.79%55.87%60.95%66.03%71.11%76.19%81.27%86.35%91.43%96.51%100.00%
+
+Sortie
+----------------
+Fichier de vidageÿ:           C:\Users\VENJ\AppData\Local\Temp\WindowsUpdateLog\wuetl.CSV.tmp.00007
+
+L'op‚ration s'est bien d‚roul‚e.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Entr‚e
+----------------
+Fichier(s)ÿ:
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250423.142227.056.1.etl
+     C:\WINDOWS\logs\WindowsUpdate\WindowsUpdate.20250423.142227.056.2.etl
+
+0.00%32.65%65.31%97.96%100.00%
+
+Sortie
+----------------
+Fichier de vidageÿ:           C:\Users\VENJ\AppData\Local\Temp\WindowsUpdateLog\wuetl.CSV.tmp.00008
+
+L'op‚ration s'est bien d‚roul‚e.
+
+
+
+
+
+
+WindowsUpdate.log written to C:\Users\VENJ\Desktop\WindowsUpdate.log

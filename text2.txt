@@ -1,0 +1,60 @@
+Étape 1: Télécharger et Installer Inno Setup
+Télécharger Inno Setup : Rendez-vous sur le site officiel Inno Setup et téléchargez la dernière version de l'installateur.
+
+Installer Inno Setup : Lancez le programme d'installation téléchargé et suivez les instructions pour installer Inno Setup sur votre machine.
+
+Étape 2: Créer un Script Inno Setup
+Ouvrir Inno Setup : Lancez Inno Setup. Vous serez accueilli par l'assistant de script qui peut vous guider à travers les étapes de base de la création d'un script d'installation. Vous pouvez également créer un script vide si vous préférez configurer les choses manuellement.
+
+Utiliser l'Assistant de Script : L'assistant de script simplifie la création d'un script de base. Il vous guide à travers la configuration des paramètres de base, tels que le nom du programme, la version, le répertoire d'installation, et les fichiers à inclure.
+
+Script de Base : Voici un exemple de script de base qui peut être utilisé pour créer un programme d'installation :
+
+pascal
+Copy code
+; Script de base pour Inno Setup
+
+[Setup]
+; Nom de l'application
+AppName=MonApplication
+; Version de l'application
+AppVersion=1.0
+; Répertoire d'installation par défaut
+DefaultDirName={pf}\MonApplication
+; Répertoire de l'icône de l'application
+DefaultGroupName=MonApplication
+; Création du raccourci sur le bureau
+CreateDesktopIcon=yes
+; Compression des fichiers
+Compression=lzma
+; Niveau de compression
+SolidCompression=yes
+
+[Files]
+; Fichier principal de l'application
+Source: "C:\Chemin\Vers\VotreApplication.exe"; DestDir: "{app}"; Flags: ignoreversion
+; Fichier supplémentaire (par exemple, des fichiers de configuration)
+Source: "C:\Chemin\Vers\UnAutreFichier.dll"; DestDir: "{app}"; Flags: ignoreversion
+
+[Icons]
+; Création d'un raccourci dans le menu démarrer
+Name: "{group}\MonApplication"; Filename: "{app}\VotreApplication.exe"
+; Création d'un raccourci sur le bureau
+Name: "{desktop}\MonApplication"; Filename: "{app}\VotreApplication.exe"
+Explications des sections du script :
+
+[Setup] : Contient les informations sur l'application, comme son nom, sa version et le répertoire d'installation par défaut.
+[Files] : Spécifie les fichiers à inclure dans l'installation et leurs emplacements.
+[Icons] : Crée des raccourcis pour l'application dans le menu Démarrer et sur le bureau.
+Étape 3: Compiler le Script
+Compiler le Script : Après avoir configuré votre script, cliquez sur le bouton Compile dans Inno Setup. Cela générera le fichier d'installation basé sur le script.
+
+Tester l'Installateur : Une fois la compilation terminée, vous trouverez le fichier d'installation dans le répertoire spécifié dans votre script ou le répertoire de sortie par défaut. Testez l'installateur en l'exécutant pour vérifier que tout fonctionne comme prévu.
+
+Étape 4: Personnaliser et Étendre
+Ajouter des Composants et des Fonctions Avancées : Inno Setup permet des personnalisations avancées comme des dialogues personnalisés, des vérifications préalables à l'installation, et des scripts pour des actions spécifiques pendant l'installation. Vous pouvez consulter la documentation officielle d'Inno Setup pour plus de détails sur ces fonctionnalités.
+
+Utiliser des Plugins et des Extensions : Inno Setup prend en charge les plugins qui peuvent étendre ses fonctionnalités. Par exemple, vous pouvez utiliser des scripts Pascal pour des tâches spécifiques ou intégrer des modules tiers pour des fonctionnalités supplémentaires.
+
+Résumé
+Inno Setup est un puissant outil pour créer des programmes d'installation sous Windows. En utilisant le script de base fourni et en adaptant les sections [Setup], [Files], et [Icons], vous pouvez facilement créer des installateurs pour vos applications. Pour des fonctionnalités plus avancées, explorez la documentation d'Inno Setup et les exemples de scripts disponibles en ligne.
